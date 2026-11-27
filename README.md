@@ -22,10 +22,9 @@ XXX@gmail.com|密码|辅助邮箱|2FA|国家（可有可无）
 
 ### 1. 设置邮件转发给自己的某个任意邮箱
 
-https://mail.google.com/mail/u/0/#settings/fwdandpop
-
 ![邮件转发](pics/邮件转发.png)
 
+https://mail.google.com/mail/u/0/#settings/fwdandpop
 - 查看 **Filters and Blocked Addresses**（过滤器和屏蔽的地址），确保是空的
 - 在 **Forwarding and POP/IMAP**（转发和 POP/IMAP）中配置好邮件转发
 
